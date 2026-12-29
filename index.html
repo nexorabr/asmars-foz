@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Asmar's Doces Árabes | Catuaí Palladium, Foz do Iguaçu</title>
+<meta name="description" content="Baklava, doces árabes e café turco na Praça de Alimentação do Catuaí Palladium, em Foz do Iguaçu.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--noite:#1b110b;--noite2:#2a1b11;--ouro:#e0aa4a;--cobre:#8a4a1f;--pist:#6f7d34;--creme:#fbf1dc;--creme2:#f2e2c0;--tx:#2a1b11;--p:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 "Red Hat Text",system-ui,sans-serif;color:var(--tx);background:var(--creme);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Amiri,serif;font-weight:700;line-height:1.05}
+a{color:inherit}
+.w{padding:0 var(--p);max-width:1180px;margin:0 auto}
+.sec{padding:72px 0}
+.rot{font:700 12px/1 "Red Hat Text";letter-spacing:.2em;text-transform:uppercase;color:var(--cobre);margin-bottom:16px}
+.esc .rot{color:var(--ouro)}
+.esc{background:var(--noite);color:var(--creme)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--ouro);color:var(--noite);font-weight:700;text-decoration:none;border-radius:4px;letter-spacing:.02em}
+.btn.vz{background:transparent;color:var(--creme);box-shadow:inset 0 0 0 1.5px var(--creme)}
+.pic{overflow:hidden;background:var(--noite2)}
+.pic img{width:100%;height:100%;object-fit:cover}
+/* barra */
+.bar{position:sticky;top:0;z-index:20;background:var(--noite);border-bottom:1px solid #4a3220}
+.bar .w{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font:700 24px Amiri,serif;color:var(--ouro);text-decoration:none}
+.bar a.btn{min-height:40px;padding:0 18px;font-size:15px}
+/* topo */
+.topo{background:var(--noite);color:var(--creme)}
+.topo .foto{aspect-ratio:4/4.3}
+.topo .tx{padding:40px var(--p) 56px}
+.topo h1{font-size:clamp(46px,13vw,92px);color:var(--creme);margin-bottom:20px}
+.topo h1 em{color:var(--ouro);font-style:italic;font-weight:400}
+.topo p{font-size:19px;max-width:30em;opacity:.9;margin-bottom:28px}
+.bts{display:flex;flex-wrap:wrap;gap:12px}
+.treli{height:26px;background:var(--noite2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26'%3E%3Cpath d='M13 2l11 11-11 11L2 13z' fill='none' stroke='%23e0aa4a' stroke-width='1.2'/%3E%3C/svg%3E") repeat-x}
+/* faixa */
+.faixa{background:var(--ouro);color:var(--noite)}
+.faixa .w{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.faixa .w>div{padding:22px 0;font-size:15px;line-height:1.3}
+.faixa b{display:block;font:700 34px Amiri,serif;line-height:1}
+.faixa .w>div+div{padding-left:20px;border-left:1.5px solid rgba(27,17,11,.35)}
+/* vitrine */
+.vit h2{font-size:clamp(38px,9vw,64px);margin-bottom:14px}
+.vit .lead{max-width:34em;margin-bottom:40px;font-size:18px}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:36px}
+.card{display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:1/1;border-radius:3px}
+.card h3{font-size:30px;margin:18px 0 6px}
+.card p{margin-bottom:16px;color:#4a3626}
+.card a.btn{align-self:flex-start;min-height:46px;padding:0 22px;background:var(--noite);color:var(--creme)}
+/* frase */
+.frase p{font:400 clamp(32px,8.4vw,66px)/1.12 Amiri,serif;max-width:17em}
+.frase .w{padding-top:0}
+/* cafe */
+.cafe .g{display:grid;gap:32px;grid-template-columns:minmax(0,1fr)}
+.cafe h2{font-size:clamp(38px,9vw,64px);margin-bottom:18px}
+.cafe .duo{display:grid;gap:14px}
+.bx{aspect-ratio:4/4.4}.bx .pic{height:100%}
+.cafe .duo .pic:not(.bx .pic){aspect-ratio:4/3}
+/* loja */
+.loja{background:var(--creme2)}
+.loja h2{font-size:clamp(38px,9vw,64px);margin-bottom:18px}
+.loja .fs{display:grid;gap:14px;margin-top:34px;grid-template-columns:minmax(0,1fr)}
+.loja .bx,.loja .pic{aspect-ratio:4/4.6}.loja .bx .pic{aspect-ratio:auto}
+.loja .pic.l{aspect-ratio:16/10}
+.end{margin-top:26px;font-weight:500}
+/* galeria */
+.gal h2{font-size:clamp(38px,9vw,64px);margin-bottom:30px}
+.gal .gg{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+.gal .pic{aspect-ratio:4/3.4}
+/* dep */
+.dep h2{font-size:clamp(38px,9vw,64px);margin-bottom:34px}
+.dep .dd{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+.dep blockquote{padding:28px 24px;background:var(--noite2);border-radius:3px;border-top:3px solid var(--ouro)}
+.dep .st{color:var(--ouro);letter-spacing:.2em;margin-bottom:12px}
+.dep blockquote p{font:400 21px/1.4 Amiri,serif;margin-bottom:16px}
+.dep cite{font-style:normal;font-size:14px;opacity:.8}
+/* pedido */
+.ped h2{font-size:clamp(38px,9vw,64px);margin-bottom:14px}
+.ped form{margin-top:26px;max-width:640px}
+.ped fieldset{border:0;padding:0;display:grid;gap:10px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.ped legend{font:700 22px Amiri,serif;margin-bottom:12px}
+.ped fieldset label{display:flex;gap:10px;align-items:center;min-height:56px;padding:0 14px;border:1.5px solid #cdb68a;border-radius:4px;background:#fff8e8;font-size:15px;min-width:0}
+.ped label:has(input[type=checkbox]:checked){background:var(--noite);border-color:var(--noite);color:var(--creme)}
+.ped label:has(:focus-visible){outline:3px solid var(--ouro);outline-offset:2px}
+.ped input[type=checkbox]{accent-color:var(--ouro);width:20px;height:20px;flex:none}
+.ped form>label{display:block;margin:22px 0 8px;font-weight:500}
+.ped input[type=text]{width:100%;min-height:52px;padding:0 14px;border:1.5px solid #cdb68a;border-radius:4px;font:inherit;background:#fff8e8}
+.ped [data-msg]{margin:20px 0;padding:16px;background:var(--creme2);border-left:4px solid var(--ouro);font-size:15px}
+.ped .btn{background:var(--noite);color:var(--creme);width:100%}
+/* duvidas */
+.duv{background:var(--creme2)}
+.duv h2{font-size:clamp(38px,9vw,64px);margin-bottom:28px}
+.duv details{border-top:1.5px solid #cdb68a;padding:18px 0;max-width:760px}
+.duv details:last-child{border-bottom:1.5px solid #cdb68a}
+.duv summary{font:700 22px Amiri,serif;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:14px}
+.duv summary::after{content:"+";color:var(--cobre);font-size:26px;line-height:1}
+.duv details[open] summary::after{content:"\2212"}
+.duv details p{margin-top:12px}
+/* hora */
+.hora h2{font-size:clamp(38px,9vw,64px);margin-bottom:24px}
+.hora .hh{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+.hora dl{display:grid;grid-template-columns:auto 1fr;gap:8px 22px;font-size:17px}
+.hora dt{opacity:.75}
+.hora address{font-style:normal;font-size:19px;margin-bottom:22px}
+footer{background:var(--noite);color:#c9b48f;padding:34px var(--p) 110px;font-size:14px;border-top:1px solid #4a3220}
+/* fixo */
+.fixo{position:fixed;left:var(--p);right:var(--p);bottom:14px;z-index:30;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}
+.fixo .btn{width:100%;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+@media(min-width:900px){
+ .sec{padding:110px 0}
+ .topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:calc(100vh - 60px);max-height:900px}
+ .topo .foto{order:2;aspect-ratio:auto;height:100%}
+ .topo .tx{padding:0 6vw;display:flex;flex-direction:column;justify-content:center}
+ .cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
+ .cafe .g{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:64px}
+ .loja .fs{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .gal .gg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .dep .dd{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .hora .hh{grid-template-columns:1fr 1fr}
+ .fixo{display:none}
+}
+@media(prefers-reduced-motion:reduce){.fixo{transition:none}}
+</style></head><body>
+<header class="bar"><div class="w"><a class="logo" href="#">Asmar's</a><a class="btn" data-btn data-botao-topo href="#pedido">Fazer pedido</a></div></header>
+
+<section class="topo">
+ <div class="foto" data-entra="foto"><div class="pic" style="height:100%"><img src="img/caixa.jpg" width="1200" height="1600" alt="Caixa com baklava, doces de pistache e de massa fina"></div></div>
+ <div class="tx">
+  <p class="rot" data-abre="0" style="color:var(--ouro);font:700 12px/1 'Red Hat Text';letter-spacing:.2em;text-transform:uppercase;margin-bottom:18px">Doces árabes · Foz do Iguaçu</p>
+  <h1 data-abre="1">Baklava de caixa cheia e <em>café turco</em> na hora</h1>
+  <p data-abre="2">Doces árabes para levar na caixa ou comer ali mesmo, com café no cezve. No Catuaí Palladium, todo dia.</p>
+  <div class="bts" data-abre="3" data-cta-topo><a class="btn" data-btn href="#pedido">Montar meu pedido</a><a class="btn vz" data-btn href="#vitrine">Ver os doces</a></div>
+ </div>
+</section>
+<div class="treli" aria-hidden="true"></div>
+
+<section class="faixa"><div class="w"><div><b>4,7</b>nota no Google<br>193 avaliações</div><div><b>10h às 23h</b>todos os dias</div></div></section>
+
+<section class="sec vit" id="vitrine"><div class="w">
+ <p class="rot">A vitrine</p>
+ <h2>Para o presente, o café da tarde ou o desejo de doce</h2>
+ <p class="lead">Seis dos doces que estão na vitrine. Escolha, marque no pedido lá embaixo e chame no WhatsApp.</p>
+ <div class="cards">
+  <article class="card" data-entra="sobe"><div class="pic"><img src="img/baklavanozes.jpg" width="1100" height="1100" alt="Baklava musallas, massa filo com recheio de nozes" loading="lazy"></div><h3>Baklava musallas</h3><p>Massa filo com recheio de nozes, em triângulos dourados.</p><a class="btn" data-btn href="#pedido">Pedir</a></article>
+  <article class="card"><div class="pic"><img src="img/nutella.jpg" width="1100" height="1100" alt="Baklava de Nutella" loading="lazy"></div><h3>Baklava Nutella</h3><p>Massa filo com avelã e Nutella, para quem quer um doce mais cremoso.</p><a class="btn" data-btn href="#pedido">Pedir</a></article>
+  <article class="card"><div class="pic"><img src="img/medalhao.jpg" width="1100" height="600" alt="Medalhões de nozes" loading="lazy"></div><h3>Medalhões de nozes</h3><p>Massa de kataifi com recheio de nozes, enrolados um a um.</p><a class="btn" data-btn href="#pedido">Pedir</a></article>
+  <article class="card"><div class="pic"><img src="img/folhado.jpg" width="1100" height="1100" alt="Folhados na travessa" loading="lazy"></div><h3>Folhados</h3><p>Para acompanhar o café ou dividir na mesa com quem você gosta.</p><a class="btn" data-btn href="#pedido">Pedir</a></article>
+  <article class="card"><div class="pic"><img src="img/rolo.jpg" width="1100" height="1000" alt="Baklava de pistache" loading="lazy"></div><h3>Baklava de pistache</h3><p>Camadas finas e pistache por cima. Um clássico da casa.</p><a class="btn" data-btn href="#pedido">Pedir</a></article>
+  <article class="card"><div class="pic"><img src="img/ninho.jpg" width="1100" height="720" alt="Doce de massa fina em ninho" loading="lazy"></div><h3>Ninhos de massa fina</h3><p>Fios crocantes dourados. Boa pedida para completar a caixa.</p><a class="btn" data-btn href="#pedido">Pedir</a></article>
+ </div>
+</div></section>
+
+<section class="sec esc frase"><div class="w"><p data-palavras>Quando a caixa fecha, o aroma do café já está pronto para a próxima mesa.</p></div></section>
+
+<section class="sec cafe"><div class="w g">
+ <div>
+  <p class="rot">Café turco</p>
+  <h2>Cada café é feito na frente de quem pede</h2>
+  <p style="max-width:30em;margin-bottom:24px;font-size:18px">O cezve de cobre vai à areia quente e a xícara chega à mesa com um docinho ao lado. Quem já foi conta no Google que vale ver o preparo.</p>
+  <a class="btn" data-btn href="#pedido" style="background:var(--noite);color:var(--creme)">Pedir um café</a>
+ </div>
+ <div class="duo"><div class="bx c1" data-entra="foto"><div class="pic"><img src="img/cafe.jpg" width="550" height="600" alt="Café sendo preparado no cezve de cobre" loading="lazy"></div></div><div class="pic"><img src="img/xicaras.jpg" width="1100" height="780" alt="Duas xícaras de café turco" loading="lazy"></div></div>
+</div></section>
+
+<section class="sec loja"><div class="w">
+ <p class="rot">A loja</p>
+ <h2>Entrou, escolheu, levou</h2>
+ <p style="max-width:32em;font-size:18px">Fica na Praça de Alimentação do Shopping Catuaí Palladium, na Av. das Cataratas. Dá para escolher direto no balcão, com a identificação de cada doce em português e inglês.</p>
+ <div class="fs"><div class="bx" data-entra="foto"><div class="pic"><img src="img/loja1.jpg" width="520" height="595" alt="Balcão de doces da Asmar's" loading="lazy"></div></div><div class="pic"><img src="img/loja2.jpg" width="520" height="595" alt="Prateleiras e balcão da loja" loading="lazy"></div><div class="pic l"><img src="img/balcao.jpg" width="1025" height="640" alt="Vitrine de doces e café turco" loading="lazy"></div></div>
+ <p class="end">Praça de Alimentação, Shopping Catuaí Palladium · Av. das Cataratas, Bourbon, Foz do Iguaçu - PR</p>
+</div></section>
+
+<section class="sec gal"><div class="w">
+ <p class="rot">Da vitrine</p>
+ <h2>As bandejas da vitrine</h2>
+ <div class="gg"><div class="pic"><img src="img/vitrine.jpg" width="1100" height="1100" alt="Vitrine com bandejas de baklava e medalhões" loading="lazy"></div><div class="pic"><img src="img/pistache.jpg" width="660" height="570" alt="Doces de pistache" loading="lazy"></div></div>
+</div></section>
+
+<section class="sec esc dep"><div class="w">
+ <p class="rot">No Google</p>
+ <h2>Quem deu 5 estrelas</h2>
+ <div class="dd">
+  <blockquote><div class="st" aria-hidden="true">★★★★★</div><p>Comida maravilhosa. Fomos em 4 pessoas, comemos shawarmas e a grande surpresa foi a fattoushe que é servida dentro do pão sírio de uma forma muito especial e é deliciosa. Super recomendo!!!</p><cite>Vanessa, no Google</cite></blockquote>
+  <blockquote><div class="st" aria-hidden="true">★★★★★</div><p>Os doces são deliciosos! O atendimento foi espetacular e o café maravilhoso!! Super recomendo!</p><cite>Mariana B., no Google</cite></blockquote>
+  <blockquote><div class="st" aria-hidden="true">★★★★★</div><p>Café maravilhoso e atendimento excelente! O atendente explicou cada etapa do preparo, apresentou as diferenças entre os cafés e nos proporcionou uma verdadeira mini aula! Sem contar a apresentação, que estava linda, e os doces, simplesmente deliciosos! Uma experiência encantadora, que vale muito a pena!</p><cite>Débora X., no Google</cite></blockquote>
+ </div>
+</div></section>
+
+<section class="sec ped" id="pedido"><div class="w">
+ <p class="rot">Pedido</p>
+ <h2>Monte o seu pedido</h2>
+ <p style="max-width:32em;font-size:18px">Marque o que você quer e toque em enviar. A mensagem já vai pronta no WhatsApp.</p>
+ <form data-pedido="5541997815778" data-oi="Oi, Asmar's! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Quais as opções de hoje e os valores?">
+  <fieldset><legend>O que vai hoje?</legend>
+   <label><input type="checkbox" value="baklava musallas (nozes)" checked>Baklava de nozes</label>
+   <label><input type="checkbox" value="baklava Nutella">Baklava Nutella</label>
+   <label><input type="checkbox" value="medalhões de nozes">Medalhões de nozes</label>
+   <label><input type="checkbox" value="baklava de pistache">Baklava de pistache</label>
+   <label><input type="checkbox" value="folhados">Folhados</label>
+   <label><input type="checkbox" value="café turco">Café turco</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Asmar's! Vim pelo site e quero fazer um pedido.</p>
+  <a class="btn" data-btn data-envia href="https://wa.me/5541997815778" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+
+<section class="sec duv"><div class="w">
+ <p class="rot">Dúvidas</p>
+ <h2>Antes de pedir</h2>
+ <details><summary>Como faço o pedido?</summary><p>Marque os doces no "Monte o seu pedido" e envie. A conversa abre no WhatsApp da Asmar's com tudo escrito.</p></details>
+ <details><summary>Quanto custa?</summary><p>Pergunte no WhatsApp: os valores são passados na conversa.</p></details>
+ <details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp se a entrega está disponível para o seu endereço.</p></details>
+ <details><summary>Qual o horário?</summary><p>Todos os dias, das 10h às 23h.</p></details>
+ <details><summary>Onde fica?</summary><p>Na Praça de Alimentação do Shopping Catuaí Palladium, Av. das Cataratas, Foz do Iguaçu.</p></details>
+ <details><summary>Tem café turco?</summary><p>Tem. Ele é preparado no cezve, no balcão.</p></details>
+</div></section>
+
+<section class="sec esc hora"><div class="w">
+ <p class="rot">Venha</p>
+ <h2>Horário e endereço</h2>
+ <div class="hh">
+  <div><address>Praça de Alimentação<br>Shopping Catuaí Palladium<br>Av. das Cataratas, Bourbon<br>Foz do Iguaçu - PR, 85853-000</address><a class="btn" data-btn href="https://wa.me/5541997815778" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+  <dl><dt>Segunda</dt><dd>10h às 23h</dd><dt>Terça</dt><dd>10h às 23h</dd><dt>Quarta</dt><dd>10h às 23h</dd><dt>Quinta</dt><dd>10h às 23h</dd><dt>Sexta</dt><dd>10h às 23h</dd><dt>Sábado</dt><dd>10h às 23h</dd><dt>Domingo</dt><dd>10h às 23h</dd></dl>
+ </div>
+</div></section>
+<footer>Asmar's Doces Árabes · Catuaí Palladium · Foz do Iguaçu</footer>
+<div class="fixo" id="fixo"><a class="btn" data-btn href="#pedido">Fazer pedido</a></div>
+<script>addEventListener('scroll',function(){document.getElementById('fixo').classList.toggle('on',scrollY>700)},{passive:true})</script>
+<script src="kit.js" defer></script>
+</body></html>
